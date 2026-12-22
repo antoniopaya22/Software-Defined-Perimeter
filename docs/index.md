@@ -1,6 +1,7 @@
 ---
 template: home.html
 title: Software-Defined Perimeter Lab
+seo_title: "Software-Defined Perimeter lab with fwknop and Docker"
 description: Reproducible, CI-tested Software-Defined Perimeter lab with fwknop Single Packet Authorization. Companion lab of SecureSDP (IJIS 2024).
 hide:
   - navigation

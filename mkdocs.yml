@@ -4,7 +4,10 @@ site_url: https://antoniopaya22.github.io/Software-Defined-Perimeter/
 repo_url: https://github.com/antoniopaya22/Software-Defined-Perimeter
 repo_name: antoniopaya22/Software-Defined-Perimeter
 edit_uri: edit/main/docs/
-copyright: Copyright &copy; Antonio Payá González and contributors
+copyright: Copyright &copy; <a href="https://antoniopaya22.github.io/">Antonio Payá González</a> and contributors
+
+hooks:
+  - overrides/seo.py
 
 theme:
   name: material
